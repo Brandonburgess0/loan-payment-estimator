@@ -1,1 +1,12 @@
-# loan-payment-estimator
+# Loan Payment Estimator
+
+A simple tool for estimating loan payments.
+
+## Features
+- Enter loan amount
+- Enter interest rate
+- Select loan duration
+- Calculate estimated payments
+
+## Purpose
+To help users understand loan costs.
