@@ -10,3 +10,5 @@ A simple tool for estimating loan payments.
 
 ## Purpose
 To help users understand loan costs.
+## Usage
+Enter loan details to estimate the payment amount over a selected period.
