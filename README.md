@@ -14,3 +14,5 @@ To help users understand loan costs.
 Enter loan details to estimate the payment amount over a selected period.
 ## Example
 Estimate monthly payments for a $5000 loan.
+## Project Goals
+Make loan repayment estimates easier to understand.
