@@ -16,3 +16,6 @@ Enter loan details to estimate the payment amount over a selected period.
 Estimate monthly payments for a $5000 loan.
 ## Project Goals
 Make loan repayment estimates easier to understand.
+## Key Benefits
+- Convenient loan estimates
+- Better repayment awareness
