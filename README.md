@@ -19,3 +19,5 @@ Make loan repayment estimates easier to understand.
 ## Key Benefits
 - Convenient loan estimates
 - Better repayment awareness
+## Future Improvements
+- Add detailed repayment breakdowns.
