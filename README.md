@@ -21,3 +21,5 @@ Make loan repayment estimates easier to understand.
 - Better repayment awareness
 ## Future Improvements
 - Add detailed repayment breakdowns.
+## Usage Tips
+Verify the interest rate and loan duration.
