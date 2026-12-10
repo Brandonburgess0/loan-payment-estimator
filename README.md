@@ -23,3 +23,5 @@ Make loan repayment estimates easier to understand.
 - Add detailed repayment breakdowns.
 ## Usage Tips
 Verify the interest rate and loan duration.
+## Testing Checklist
+- [ ] Verify repayment estimates using sample loan details.
